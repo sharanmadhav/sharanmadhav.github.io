@@ -1,29 +1,138 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sharan Madhav</title>
-    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sharan Madhav — Freelance Backend & Full-Stack Engineer</title>
+<meta name="description" content="Freelance Java / Spring Boot and full-stack engineer (ex-Zoho). APIs, microservices, payments & subscription backends, performance fixes. $25/hr, paid trial task welcome.">
+<style>
+:root{--ink:#14171f;--mute:#5b6270;--line:#e4e7ec;--bg:#fbfbfc;--acc:#1f5eff;--acc-soft:#eef3ff}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:920px;margin:0 auto;padding:0 22px}
+header{padding:64px 0 36px;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);font-weight:600}
+h1{font-size:40px;line-height:1.15;margin:10px 0 14px;letter-spacing:-.02em}
+.lede{font-size:19px;color:var(--mute);max-width:700px;margin:0 0 24px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 18px;border-radius:9px;font-weight:600;font-size:15px}
+.btn.primary{background:var(--acc);color:#fff}.btn.primary:hover{text-decoration:none;opacity:.92}
+.btn.ghost{border:1px solid var(--line);color:var(--ink);background:#fff}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:28px;color:var(--mute);font-size:14px}
+.facts b{display:block;color:var(--ink);font-size:20px}
+section{padding:44px 0;border-bottom:1px solid var(--line)}
+h2{font-size:24px;margin:0 0 18px;letter-spacing:-.01em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}
+.card h3{margin:0 0 6px;font-size:17px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.tags{margin-top:10px;font-size:12.5px;color:var(--mute)}
+.case{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;margin-bottom:14px}
+.case h3{margin:0 0 4px;font-size:18px}
+.case .meta{font-size:13px;color:var(--mute);margin-bottom:10px}
+.case dl{display:grid;grid-template-columns:110px 1fr;gap:6px 14px;margin:0;font-size:15px}
+.case dt{font-weight:600}.case dd{margin:0;color:#2b303b}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.steps li{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px 16px 56px;position:relative}
+.steps li:before{content:counter(s);position:absolute;left:18px;top:15px;width:26px;height:26px;border-radius:50%;background:var(--acc-soft);color:var(--acc);font-weight:700;text-align:center;line-height:26px;font-size:14px}
+.price{background:var(--acc-soft);border-radius:12px;padding:22px}
+.price b{font-size:28px}
+footer{padding:36px 0 60px;color:var(--mute);font-size:14px}
+@media(max-width:600px){h1{font-size:30px}.case dl{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
-    <div class="bg-particles"></div>
-    <div class="battle-card">
-        <div class="header">Sharan Madhav</div>
-        <div class="content">
-            <div class="title">Full Stack Developer</div>
-            <div class="subtitle">Zoho Survey Team</div>
-            <div class="skills"><b>Enterprise Application Development | Performance Tuning | Security & Monitoring </b></div>
-            <div class="stats-panel">
-                <img class="github-image" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sharanmadhav&layout=compact&langs_count=7&theme=tokyonight"/>
-            </div>
-        </div>
-        <div class="holo-effect"></div>
-    </div>
-    <div class="character" id="character"></div>
-    <div class="catch-message" id="catchMessage">Catch Me!</div>
-    <div class="catch-counter" id="catchCounter">Catches: 0</div>
-    <script src="styles.js"></script>
+<header><div class="wrap">
+  <div class="eyebrow">Available for freelance &amp; contract work</div>
+  <h1>Backend &amp; full-stack engineer who ships systems that survive production.</h1>
+  <p class="lede">I'm Sharan Madhav, a Java / Spring Boot engineer with 4 years of production experience, 3 of them at Zoho. I build APIs, microservices, payment and subscription backends, and dashboards, and I fix slow or fragile systems.</p>
+  <div class="cta">
+    <a class="btn primary" href="mailto:sharanmadhavd@gmail.com?subject=Project%20enquiry">Email me about a project</a>
+    <a class="btn ghost" href="https://github.com/sharanmadhav">GitHub</a>
+    <a class="btn ghost" href="https://www.linkedin.com/in/sharanmadhav">LinkedIn</a>
+    <a class="btn ghost" href="Sharan_Madhav_CV_Freelance.pdf">CV (PDF)</a>
+  </div>
+  <div class="facts">
+    <div><b>4 yrs</b>production backend</div>
+    <div><b>200+</b>enterprise customers on workflows I built</div>
+    <div><b>~40%</b>faster reports module</div>
+    <div><b>IST</b>overlaps US East, UK, EU &amp; AU</div>
+  </div>
+</div></header>
+
+<section><div class="wrap">
+  <h2>What I can do for you</h2>
+  <div class="grid">
+    <div class="card"><h3>APIs &amp; backends</h3><p>REST APIs and Spring Boot microservices with auth (OAuth/JWT), clean data models and docs your team can maintain.</p><div class="tags">Java · Spring Boot · Node/TypeScript · MySQL · Postgres · Redis</div></div>
+    <div class="card"><h3>Payments &amp; subscriptions</h3><p>Subscription plans, billing workflows, payment-file processing and reconciliation, built for correctness first.</p><div class="tags">Subscriptions · remittance pipelines · encryption</div></div>
+    <div class="card"><h3>Performance &amp; rescue</h3><p>Slow pages, timeouts, a monolith that's hard to change: I measure first, then fix the real bottleneck.</p><div class="tags">Query tuning · profiling · monolith → services</div></div>
+    <div class="card"><h3>Dashboards &amp; internal tools</h3><p>Admin panels, reporting and real-time dashboards on top of your data.</p><div class="tags">React · Ember · Next.js · ECharts</div></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Selected work</h2>
+  <div class="case">
+    <h3>Zoho Survey: subscription workflows and faster reports</h3>
+    <div class="meta">Zoho Corporation · 2022–2025 · Java, Spring Boot, MySQL, Redis, React, Ember</div>
+    <dl>
+      <dt>Problem</dt><dd>A paid plan serving enterprise customers needed reliable recurring workflows, and the Reports module had become slow.</dd>
+      <dt>What I did</dt><dd>Designed the backend workflows for the subscription plan; refactored report generation and optimised the MySQL queries behind it; built REST APIs used by the web and mobile apps; added SEBI-compliant payload encryption for premium customers.</dd>
+      <dt>Result</dt><dd>200+ recurring enterprise customers a month on the plan; Reports about 40% faster; APIs serving 1,000+ active mobile users.</dd>
+    </dl>
+  </div>
+  <div class="case">
+    <h3>Financial remittance automation</h3>
+    <div class="meta">Current role, healthcare payments · 2025–now · Spring Boot microservices</div>
+    <dl>
+      <dt>Problem</dt><dd>Recurring remittance work was manual, and legacy monolith modules were hard to scale.</dd>
+      <dt>What I did</dt><dd>Migrated legacy modules to Spring Boot microservices; designed automation pipelines for recurring remittances; own production performance for large remittance-file processing.</dd>
+      <dt>Result</dt><dd>About 40% less manual operational effort.</dd>
+    </dl>
+  </div>
+  <div class="case">
+    <h3>PaymentTracker: expenses from bank emails</h3>
+    <div class="meta">Personal product · Java, Spring Boot microservices, Gmail OAuth, JWT</div>
+    <dl>
+      <dt>What it does</dt><dd>Reads bank transaction emails through Gmail OAuth, parses them with per-bank parsers, and turns them into budgets and analytics dashboards.</dd>
+      <dt>Lesson</dt><dd>AI-generated parsers passed the samples but misread Indian digit grouping (1,23,456.78). I caught it by reconciling against a bank statement, then added real-email fixture tests per bank and a review queue for anything unparseable.</dd>
+    </dl>
+  </div>
+  <div class="case">
+    <h3>Pulse: infrastructure monitoring</h3>
+    <div class="meta">Personal project · Rust, Go, Kafka/Redpanda, VictoriaMetrics, ClickHouse, Next.js</div>
+    <dl>
+      <dt>What it does</dt><dd>A Rust agent ships metrics and logs to a Go ingester; Kafka decouples storage (VictoriaMetrics, ClickHouse) from a rule-based alerter; a live Next.js dashboard sits on top. Docker, CI and Kubernetes manifests included.</dd>
+    </dl>
+  </div>
+  <div class="case">
+    <h3>Tempo: daily planning &amp; time tracking</h3>
+    <div class="meta">Personal product · Next.js, Supabase/Postgres, PWA · <a href="https://github.com/sharanmadhav/tempo">source on GitHub</a></div>
+    <dl>
+      <dt>What it does</dt><dd>Mobile-first PWA with row-level security on every table, realtime sync, an offline mutation queue and email/Google sign-in.</dd>
+    </dl>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>How working with me goes</h2>
+  <ol class="steps">
+    <li><b>Free 30-minute call.</b> You explain the problem; I tell you honestly whether I'm the right person and roughly what it takes.</li>
+    <li><b>Small paid trial task.</b> A few hours of real work so you can judge my code and communication before committing.</li>
+    <li><b>Build in small, reviewed steps.</b> Pull requests you can read, a short written update every week, and no surprises on hours.</li>
+    <li><b>Handover.</b> Docs and tests so your team (or the next developer) can carry it on.</li>
+  </ol>
+</div></section>
+
+<section><div class="wrap">
+  <div class="price">
+    <div><b>$25/hr</b> · invoiced monthly, or a fixed price for well-defined projects</div>
+    <p style="margin:8px 0 0;color:var(--mute)">Based in Chennai, India. Flexible hours with overlap for US East, UK, EU and Australia.</p>
+    <p style="margin:14px 0 0"><a class="btn primary" href="mailto:sharanmadhavd@gmail.com?subject=Project%20enquiry">Tell me about your project</a></p>
+  </div>
+</div></section>
+
+<footer><div class="wrap">Sharan Madhav D · <a href="mailto:sharanmadhavd@gmail.com">sharanmadhavd@gmail.com</a> · <a href="https://github.com/sharanmadhav">github.com/sharanmadhav</a> · <a href="https://www.linkedin.com/in/sharanmadhav">linkedin.com/in/sharanmadhav</a></div></footer>
 </body>
 </html>
